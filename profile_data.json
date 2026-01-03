@@ -1,0 +1,119 @@
+{
+  "personal_info": {
+    "name": "Jaswanth Atupakam",
+    "title": "AI Engineer | B.Tech CSE - Artificial Intelligence",
+    "email": "jaswanth733.official@gmail.com",
+    "phone": "+91 7330608257",
+    "location": "Vadodara, India",
+    "linkedin": "https://www.linkedin.com/in/jaswanth-atupakam",
+    "github": "https://github.com/Jshhnani?tab=repositories"
+  },
+  "summary": "AI Engineering student specializing in Machine Learning, Deep Learning, and Generative AI. Currently working as an AI Intern at RUBIXE with hands-on experience in building RAG systems, computer vision pipelines, and production ML workflows. Proficient in Python, LLMs, and end-to-end AI solution development.",
+  "experience": [
+    {
+      "company": "RUBIXE",
+      "position": "AI Intern",
+      "location": "Remote",
+      "start_date": "October 2024",
+      "end_date": "Present",
+      "responsibilities": [
+        "Worked on end-to-end automation pipelines for evaluating Python project submissions using Apache Airflow for orchestration",
+        "Designed and maintained daily Apache Airflow DAGs to manage evaluation workflows triggered by frontend submissions hosted on AWS EC2",
+        "Integrated EC2-based submission services with backend evaluation logic on local servers, ensuring reliable dataflow across hybrid infrastructure",
+        "Contributed to Django-based internal trainer platform, gaining hands-on experience with production backend code",
+        "Assisted in development of proctoring service MVP using OpenCV and Mediapipe for visual anomaly detection and Silero VAD for voice-based anomaly detection"
+      ],
+      "technologies": ["Python", "Apache Airflow", "Django", "AWS EC2", "OpenCV", "Mediapipe", "Deep Learning", "Computer Vision"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Parul University",
+      "degree": "B.Tech in Computer Science Engineering - Artificial Intelligence",
+      "location": "Vadodara, India",
+      "graduation_date": "May 2025",
+      "start_date": "August 2021",
+      "gpa": "",
+      "relevant_coursework": []
+    },
+    {
+      "institution": "Sri Chaitanya Junior College",
+      "degree": "12th - BIEAP",
+      "location": "Vijayawada, India",
+      "graduation_date": "April 2021",
+      "start_date": "June 2019",
+      "percentage": "93.60%",
+      "relevant_coursework": []
+    },
+    {
+      "institution": "Silver Bells E.M High School",
+      "degree": "10th - SSC",
+      "location": "Railway Kodur, India",
+      "graduation_date": "April 2019",
+      "start_date": "June 2018",
+      "percentage": "92.15%",
+      "relevant_coursework": []
+    }
+  ],
+  "skills": {
+    "programming_languages": ["Python", "SQL"],
+    "frameworks": ["Flask", "Django", "REST API", "LangChain", "Llama Index", "Streamlit"],
+    "libraries": ["Pandas", "NumPy", "Scikit-Learn", "SciPy", "PyTorch", "TensorFlow", "OpenCV", "Matplotlib", "Seaborn"],
+    "cloud_and_devops": ["Docker", "Apache Airflow", "AWS EC2", "Kafka Streaming"],
+    "ai_ml_technologies": ["Machine Learning", "Deep Learning", "NLP", "Computer Vision", "LLMs", "RAG (Retrieval-Augmented Generation)", "Fine Tuning", "Generative AI", "FAISS", "HuggingFace", "Groq"],
+    "soft_skills": ["Communication", "Problem Solving", "Stakeholder Management", "Time Management"]
+  },
+  "projects": [
+    {
+      "name": "Research Chat System (RAG)",
+      "duration": "July 2025 - August 2025",
+      "description": "Designed and implemented end-to-end Retrieval-Augmented Generation pipeline using LangChain for context-aware question answering over multiple research PDFs",
+      "responsibilities": [
+        "Built semantic vector search layer using HuggingFace BGE embeddings and FAISS vector database for efficient similarity search",
+        "Integrated Groq-hosted LLaMA-3.3-70B with prompt-engineered context grounding to reduce hallucinations",
+        "Developed Streamlit UI with multi-PDF upload, session-level vector caching and response-time evaluation"
+      ],
+      "technologies": ["Python", "LangChain", "FAISS", "HuggingFace", "LLaMA-3.3-70B", "Groq", "Streamlit", "RAG"],
+      "link": ""
+    },
+    {
+      "name": "Automatic License Plate Detection System",
+      "duration": "April 2025 - May 2025",
+      "description": "Built computer vision pipeline to detect and recognize vehicle license plates from images for automated vehicle identification",
+      "responsibilities": [
+        "Developed CV pipeline using OpenCV and Python for license plate detection",
+        "Processed and merged bounding box detection with OCR text recognition",
+        "Designed visualization module to highlight detected plates and validate OCR predictions",
+        "Enabled automated vehicle identification for traffic monitoring and smart surveillance"
+      ],
+      "technologies": ["Python", "OpenCV", "OCR", "Computer Vision"],
+      "link": ""
+    },
+    {
+      "name": "Customer Complaint Classification",
+      "duration": "June 2024 - November 2024",
+      "description": "Developed ML model to classify customer complaints, improving response accuracy and reducing manual review time",
+      "responsibilities": [
+        "Built Logistic Regression model with NLP for customer complaint classification",
+        "Utilized TF-IDF vectorization to convert textual complaints into numerical features",
+        "Created Flask web interface for real-time classification and interaction",
+        "Streamlined customer service workflows for businesses across finance and retail sectors"
+      ],
+      "technologies": ["Python", "Scikit-Learn", "NLP", "TF-IDF", "Logistic Regression", "Flask"],
+      "link": ""
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified Data Scientist - Silver Certification",
+      "issuer": "NASSCOM",
+      "date": "June 2025",
+      "description": "National-level assessment aligned with NSQF Level 5 standards. Demonstrated proficiency in data analysis, machine learning, and statistical modeling."
+    }
+  ],
+  "languages": [
+    {"language": "English", "proficiency": "Professional Working Proficiency"},
+    {"language": "Telugu", "proficiency": "Native"},
+    {"language": "Hindi", "proficiency": "Professional Working Proficiency"}
+  ]
+}
